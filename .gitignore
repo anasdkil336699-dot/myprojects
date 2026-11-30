@@ -1,0 +1,8 @@
+# Course files stay on this computer only (report and assignment)
+*.docx
+*.pdf
+~$*
+*.tmp
+
+# Local editor / tool settings
+.claude/
